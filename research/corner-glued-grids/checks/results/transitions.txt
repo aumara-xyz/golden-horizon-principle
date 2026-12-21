@@ -1,0 +1,12 @@
+d hidden labeled swap_orbits opposite_subset
+0 25 12443933568 15494084 7288860
+1 26 315345200 652836 621161
+2 27 3477456 34306 47427
+3 28 57520 3895 4705
+4 29 1820 420 440
+5 30 60 30 30
+6 31 1 1 1
+Labeled transition systems: 12762815625
+Swap orbits: 16185572
+Burnside orbits: 16185572
+Opposite subset agrees: yes

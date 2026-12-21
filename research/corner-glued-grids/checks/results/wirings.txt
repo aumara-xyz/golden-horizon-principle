@@ -1,0 +1,11 @@
+d hidden all forward predicted_forward
+0 25 7288860 12 12
+1 26 621161 52 52
+2 27 47427 91 91
+3 28 4705 82 82
+4 29 440 40 40
+5 30 30 10 10
+6 31 1 1 1
+Labeled wirings: 7962624
+Forward subset: 288
+Rank disagreements: 0
