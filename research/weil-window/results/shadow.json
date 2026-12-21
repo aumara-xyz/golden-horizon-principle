@@ -1,0 +1,81 @@
+{
+  "grid": "j/16, j=0,...,31",
+  "units": "1/6400",
+  "calibrated_integers": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    178,
+    374,
+    570,
+    766,
+    963,
+    1159,
+    1462,
+    1912,
+    2361,
+    2811,
+    3261,
+    3824,
+    4413,
+    5001,
+    5661,
+    6537,
+    7414,
+    8290,
+    9166,
+    10043
+  ],
+  "decoded": [
+    {
+      "location": "1087/1568",
+      "weight": "49/100",
+      "rounded_label": 2
+    },
+    {
+      "location": "4465/4064",
+      "weight": "127/200",
+      "rounded_label": 3
+    },
+    {
+      "location": "771/556",
+      "weight": "139/400",
+      "rounded_label": 4
+    },
+    {
+      "location": "103/64",
+      "weight": "18/25",
+      "rounded_label": 5
+    }
+  ],
+  "minimum_D_millionths": [
+    [
+      445843,
+      44285
+    ],
+    [
+      267796,
+      366487
+    ],
+    [
+      283944,
+      62629
+    ],
+    [
+      179216,
+      540546
+    ]
+  ],
+  "local_noise_checks": 240,
+  "equal_grid_samples": 32,
+  "equal_Bloom_differences": 15
+}

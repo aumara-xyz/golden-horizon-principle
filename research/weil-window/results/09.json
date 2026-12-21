@@ -1,0 +1,28 @@
+{
+  "complement": "[0.10000000 +/- 3e-13]",
+  "coupling": "[2.8781499e-20 +/- 3.78e-28]",
+  "cutoff": 560,
+  "degrees": 620,
+  "entry_error": "[2.1780553e-49 +/- 4.73e-57]",
+  "even": {
+    "dimension": 310,
+    "margin": "[1.00000000e-26 +/- 3e-39]",
+    "passed": true,
+    "residual_plus_quadrature": "[9.11769257e-44 +/- 1.74e-53]",
+    "target": "1e-24"
+  },
+  "floor": "[0.10000000 +/- 3e-13]",
+  "mass": "[5.7526021e-42 +/- 2.80e-50]",
+  "odd": {
+    "dimension": 310,
+    "margin": "[1.00000000e-23 +/- 3e-36]",
+    "passed": true,
+    "residual_plus_quadrature": "[9.11198447e-44 +/- 4.17e-53]",
+    "target": "1e-21"
+  },
+  "order": 104,
+  "outside": "[0.1085610281 +/- 2.34e-11]",
+  "pole_tail": "[4.5005639e-1679 +/- 2.50e-1687]",
+  "prime_powers": 4,
+  "window": "09"
+}
