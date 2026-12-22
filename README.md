@@ -20,6 +20,7 @@
 | 8 | `SCIENCE_SPIRITUALITY_BRIDGE.md` | The symbolic companion layer — explicitly meaning-language, never evidence. |
 | 9 | [Weil positivity on compact windows](research/weil-window/README.md) | Mathematical preprint, 21 December 2026. Explicit bounds, a cutoff obstruction and recovery of prime weights. |
 | 10 | [Observability of corner-glued cubic grids](research/corner-glued-grids/README.md) | Discrete mathematics preprint, 21 December 2026. Hidden modes, optimal sensor placement and the five-cube census. |
+| 11 | [Energy Sensing IV · What outlasts the peptide?](research/energy-sensing-iv/Energy-Sensing-IV.md) · [PDF](research/energy-sensing-iv/Energy-Sensing-IV.pdf) | Methods paper for review, 22 December 2026. How measurement timing affects what we can infer about persistent peptide signals. |
 
 **Frozen of record:** `GHP_v1_618_MASTER.md` — the original 15,635-line research master, frozen as the append-only archive. Cite it for provenance; it is not the recommended first read. `GHP_CORE_SHARE_PAPER.md` (core-v0.023) is kept as the timestamped **priority record** with a dated banner; `GHP_CORE_v2.md` and `GHP_BOUNDARY_PROGRAM.md` are kept as the v2/v1 editions of record with deprecation banners.
 
